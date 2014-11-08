@@ -8,6 +8,18 @@ You'll still want to ensure you've disabled anything that would prevent errors f
 config.action_dispatch.show_exceptions = false # this is the default setting in production
 ```
 
+If you have added items to [Rails' log filtering](http://guides.rubyonrails.org/action_controller_overview.html#parameters-filtering), you can also make sure that those items are not sent to Sentry:
+
+```ruby
+# in your application.rb:
+config.filter_parameters << :password
+
+# in an initializer, like sentry.rb
+Raven.configure do |config|
+  config.sanitize_fields = Rails.application.config.filter_parameters.map(&:to_s)
+end
+```
+
 ### Rack
 
 Add ```use Raven::Rack``` to your ```config.ru``` or other rackup file (this is automatically inserted in Rails).
