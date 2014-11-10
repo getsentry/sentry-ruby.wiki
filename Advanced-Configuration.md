@@ -154,6 +154,20 @@ Raven.configure do |config|
 end
 ```
 
+Allow user to specify an array of fields to sanitize. Replaces the values with the string mask (********)
+
+When used with Rails, copy rails filter params
+```ruby
+Raven.configure do |config|
+  config.sanitize_fields = Rails.application.config.filter_parameters.map(&:to_s)
+end
+```
+```ruby
+Raven.configure do |config|
+  config.sanitize_fields = %w(host User-Agent)
+end
+```
+
 ## Testing Your Configuration
 
 To ensure you've setup your configuration correctly we recommend running the
