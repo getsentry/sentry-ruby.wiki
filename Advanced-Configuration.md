@@ -163,6 +163,16 @@ Raven.configure do |config|
 end
 ```
 
+By default, Sentry sends up a stacktrace with an exception. This stacktrace may contain data which you may consider to be sensitive, including lines of source code, line numbers, module names, and source paths. To wipe the stacktrace from all error reports, require and add the RemoveStacktrace processor:
+
+```ruby
+require 'raven/processor/removestacktrace'
+
+Raven.configure do |config|
+  config.processors << Raven::Processor::RemoveStacktrace
+end
+```
+
 ## Testing Your Configuration
 
 To ensure you've setup your configuration correctly we recommend running the
