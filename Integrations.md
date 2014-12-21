@@ -20,6 +20,14 @@ Raven.configure do |config|
 end
 ```
 
+You may also want to use the Rails logger: 
+
+```ruby
+Raven.configure do |config|
+  config.logger = Rails.logger
+end
+```
+
 ### Rack
 
 Add ```use Raven::Rack``` to your ```config.ru``` or other rackup file (this is automatically inserted in Rails).
