@@ -18,15 +18,6 @@ config.filter_parameters << :password
 Raven.configure do |config|
   config.sanitize_fields = Rails.application.config.filter_parameters.map(&:to_s)
 end
-```
-
-You may also want to use the Rails logger: 
-
-```ruby
-Raven.configure do |config|
-  config.logger = Rails.logger
-end
-```
 
 ### Rack
 
