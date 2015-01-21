@@ -21,5 +21,7 @@ Raven.configure do |config|
 end
 ```
 
+Note: to disable raven completely (it is no longer disabled by default in Development) you must set dsn to a falsey value (refer to issue #209) for details.
+
 ## Integrations
 Most of the time, Raven will automatically capture uncaught exceptions in Rake, Rails, Rack, etc. For a full list of included integrations, and information about how to configure them, see [[Integrations]].
