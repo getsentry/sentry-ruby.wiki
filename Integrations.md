@@ -51,3 +51,25 @@ class UserSession < Authlogic::Session::Base
   end
 end
 ```
+
+### Disabling Integrations Entirely
+
+If you wish to activate integrations manually (or don't want them activated by default), require "raven/base" instead of "raven" or "sentry-raven".
+
+```ruby
+# Gemfile
+
+gem 'sentry-raven', require: false
+
+```
+
+And in your initialization code:
+
+```ruby
+require "raven/base"
+require "raven/integrations/rails"
+require "raven/integrations/delayed_job"
+#etc
+```
+
+This stops you from calling Raven.inject, which is where all this integration loading occurs.
