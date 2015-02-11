@@ -95,7 +95,7 @@ end
 ```
 
 This example uses a thread, but other tools can be used (GirlFriday, Resque, Sidekiq, etc...) as
-long as the `event` argument is eventually passed to `Raven.send`.
+long as the `event` argument is eventually passed to `Raven.send`. Here's an example using [Sidekiq and ActiveJob](https://gist.github.com/marclennox/b2dc84cc449164ff1397).
 
 ### Logging
 
