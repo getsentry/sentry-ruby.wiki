@@ -53,7 +53,7 @@ be sent to Sentry. Events are passed to the Proc or lambda you provide - returni
 
 ```ruby
 Raven.configure do |config|
-  config.should_send = Proc.new { |e| true unless e.contains_sensitive_info? }
+  config.should_capture = Proc.new { |e| true unless e.contains_sensitive_info? }
 end
 ```
 
