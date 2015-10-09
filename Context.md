@@ -21,7 +21,7 @@ The following attributes are available:
 
 ## Providing Request Context
 
-Most of the time you're not actually calling out to Raven directly, but you still want to provide some additional context. This lifecycle generally constists of something like the following:
+Most of the time you're not actually calling out to Raven directly, but you still want to provide some additional context. This lifecycle generally consists of something like the following:
 
 - Set some context via a middleware (e.g. the logged in user)
 - Send all given context with any events during the request lifecycle
