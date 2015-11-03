@@ -70,14 +70,13 @@ end
 
 ### SSL Verification
 
-By default SSL certificate verification is **disabled** in the client. This choice
-was made due to root CAs not being commonly available on systems. If you'd like
-to change this, you can enable verification by passing the ``ssl_verification``
+By default SSL certificate verification [is **enabled** in the client](https://github.com/getsentry/raven-ruby/commit/e54be4d78ffdd2af8c7880029f5105ef526245ac). If you'd like
+to change this, you can disable verification by passing the ``ssl_verification``
 flag:
 
 ```ruby
 Raven.configure do |config|
-  config.ssl_verification = true
+  config.ssl_verification = false
 end
 ```
 
