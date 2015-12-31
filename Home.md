@@ -1,7 +1,3 @@
-Raven is a Ruby client for Sentry, a realtime error logging and aggregation platform. 
+DEPRECATED
 
-* [[Getting Started]]
-* [[Integrations]]
-* [[Advanced Configuration]]
-* [[Capturing Events]]
-* [[Context]]
+[Please use the enhanced Sentry documentation here.](https://docs.getsentry.com/hosted/clients/ruby/)
