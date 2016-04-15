@@ -45,7 +45,13 @@ Raven.configure do |config|
 end
 ```
 
-You can find the list of exceptions that are excluded by default in [Raven::Configuration::IGNORE_DEFAULT](https://github.com/getsentry/raven-ruby/blob/master/lib/raven/configuration.rb). Remember you'll be overriding those defaults by setting this configuration.
+You can find the list of exceptions that are excluded by default in [Raven::Configuration::IGNORE_DEFAULT](https://github.com/getsentry/raven-ruby/blob/5868ef0e45fd300fb560b6f3b8069fd42def421e/lib/raven/configuration.rb#L112). Remember you'll be overriding those defaults by setting this configuration. If you'd just like to add exceptions to the list, do this:
+
+```ruby
+Raven.configure do |config|
+  config.excluded_exceptions << 'Custom::Exception'
+end
+```
 
 You can also use a configuration option to determine if an individual event should
 be sent to Sentry. Events are passed to the Proc or lambda you provide - returning
