@@ -99,8 +99,8 @@ Raven.configure do |config|
 end
 ```
 
-This example uses a thread, but other tools can be used (GirlFriday, Resque, Sidekiq, etc...) as
-long as the `event` argument is eventually passed to `Raven.send_event`. Here's an example using [Sidekiq and ActiveJob](https://gist.github.com/marclennox/b2dc84cc449164ff1397).
+This example uses a thread, but other tools can be used (GirlFriday, Resque, Sidekiq, SuckerPunch, etc...) as
+long as the `event` argument is eventually passed to `Raven.send_event`. Here's an example using [ActiveJob](https://gist.github.com/coorasse/395433b21f787751e3f0861b5bb14409).
 
 ### Logging
 
