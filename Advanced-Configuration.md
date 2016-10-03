@@ -181,7 +181,7 @@ end
 ## Testing Your Configuration
 
 To ensure you've setup your configuration correctly we recommend running the
-included rake task::
+included rake task:
 
 ```bash
 $ rake raven:test[https://public:secret@app.getsentry.com/3825]
